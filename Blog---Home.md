@@ -1,3 +1,3 @@
->Welcome to the Blog wiki! Started at April 2016.
+##### Welcome to the Blog wiki! Started at April 2016.
 
-#### The Project Structure is generated with Yeoman Scaffolding Tool. 
+>The Project Structure is generated with Yeoman Scaffolding Tool. 
